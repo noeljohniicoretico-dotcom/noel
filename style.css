@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background: #160f0f;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    background: white;
+    padding: 50px;
+    margin-top: 100px;
+    border-radius: 50px;
+}
+
+input, textarea, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background: #4CAF50;
+    color: rgb(0, 0, 0);
+    border: none;
+    text-align: center;
+}
+
+.cv {
+    width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+.profile {
+    width: 120px;
+    border-radius: 50%;
+}

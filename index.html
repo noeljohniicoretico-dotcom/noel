@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CV Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Create Your CV</h2>
+    <form action="process.php" method="POST" enctype="multipart/form-data">
+
+        <input type="text" name="fullname" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="phone" placeholder="Phone Number">
+
+        <textarea name="objective" placeholder="Career Objective"></textarea>
+
+        <input type="text" name="education" placeholder="Education">
+        <input type="text" name="skills" placeholder="Skills (comma separated)">
+
+        <label>Upload Profile Picture:</label>
+        <input type="file" name="photo" accept="image/*" required>
+
+        <button type="submit">Generate CV</button>
+    </form>
+</div>
+
+</body>
+</html>
